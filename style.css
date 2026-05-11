@@ -1,0 +1,206 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  background-color: rgb(54, 54, 54);
+}
+.logo {
+  color: darkorange;
+}
+body p {
+  color: darkorange;
+}
+header {
+  display: flex;
+  justify-content: center;
+  padding: 20px;
+  border-bottom: 1px solid #333;
+}
+.opis {
+  padding: 80px 10%;
+  background: #222;
+}
+
+.opis-container {
+  display: flex;
+  align-items: center;
+  gap: 80px;
+}
+
+.opis-image img {
+  width: 500px;
+  border-radius: 15px;
+}
+
+.opis-text {
+  max-width: 600px;
+  color: #ddd;
+  line-height: 1.8;
+}
+
+.opis-text h2 {
+  color: #ffb566;
+  font-size: 36px;
+  margin-bottom: 20px;
+}
+
+.opis-text .welcome {
+  color: #fff;
+  margin-bottom: 20px;
+}
+
+.opis-text .end {
+  color: #ffb566;
+  font-weight: bold;
+}
+
+nav {
+  display: flex;
+  gap: 35px;
+  font-size: 14px;
+}
+
+nav a {
+  color: #ccc;
+  text-decoration: none;
+}
+
+nav a:hover {
+  color: #ffb566;
+}
+nav a {
+  color: darkorange;
+  margin-left: 35px;
+  text-decoration: none;
+}
+.card {
+  background: #2a2b2f;
+  border-radius: 12px;
+  overflow: hidden;
+  text-align: center;
+  padding-bottom: 20px;
+  transition: 0.3s;
+}
+
+.cards {
+  max-width: 1200px;
+  margin: 50px auto;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 30px;
+  padding: 20px;
+}
+
+.card {
+  background: #2a2b2f;
+  border-radius: 12px;
+  overflow: hidden;
+  text-align: center;
+  padding-bottom: 20px;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.card h3 {
+  margin: 15px 10px 10px;
+  color: #ffb566;
+}
+
+.card p {
+  font-size: 14px;
+  color: #aaa;
+  padding: 0 15px;
+}
+
+.card button {
+  margin-top: 15px;
+  padding: 10px 25px;
+  border: none;
+  border-radius: 20px;
+  background: #ffb566;
+  cursor: pointer;
+}
+header nav a {
+  margin: 0 10px;
+}
+
+.cards {
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+}
+
+.an__opis {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 20px;
+}
+
+.an__opis-container {
+  text-align: center;
+  max-width: 800px;
+  color: #ddd;
+  line-height: 1.8;
+}
+.an__opis-image img {
+  width: 100%;
+  max-width: 600px;
+  max-height: 400px;
+  object-fit: cover;
+  border-radius: 15px;
+  display: block;
+  margin: 0 auto;
+}
+
+.site-footer {
+  margin-top: 80px;
+  padding: 60px 20px;
+  background: #1a1b1e;
+  border-top: 1px solid #333;
+  text-align: center;
+}
+
+.footer-title {
+  color: #fff;
+  margin-bottom: 25px;
+  font-size: 18px;
+}
+
+.subscribe-form {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  max-width: 500px;
+  margin: 0 auto;
+}
+
+#userEmail {
+  padding: 12px 25px;
+  border-radius: 30px;
+  border: 1px solid #444;
+  background: #2a2b2f;
+  color: white;
+  width: 280px;
+  outline: none;
+  transition: border-color 0.3s;
+}
+
+.subscribe-form button {
+  padding: 12px 30px;
+  border-radius: 30px;
+  border: none;
+  background: darkorange;
+  color: white;
+  font-weight: bold;
+}

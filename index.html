@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Мир животных</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <div class="logo">
+        <b>Мир животных</b><br />
+        <span>ЭНЦИКЛОПЕДИЯ ЖИВОТНЫХ</span>
+      </div>
+      <nav>
+        <a href="categorie.html">Категории животных</a>
+        <a href="rare.html">Редкие животные</a>
+        <a href="catalog.html">Энциклопедия животных</a>
+      </nav>
+    </header>
+    <section class="opis">
+      <div class="opis-container">
+        <div class="opis-image">
+          <img src="img/lion.jpg" alt="лев" />
+        </div>
+
+        <div class="opis-text">
+          <h2>Сайт-энциклопедия животных</h2>
+          <p class="welcome">Добро пожаловать в мир животных!</p>
+          <p>
+            Я постарался собрать самое интересное и познавательное про животных,
+            птиц и рыб с описанием и фото.
+          </p>
+          <p class="end">Желаю приятного просмотра!</p>
+        </div>
+      </div>
+    </section>
+    <section class="cards">
+      <a href="catalog.html">
+        <div class="card">
+          <img src="img/panda.jfif" />
+          <h3>Энциклопедия животных</h3>
+          <button>Перейти</button>
+        </div>
+      </a>
+      <a href="rare.html">
+        <div class="card">
+          <img src="img/leopard.jpg" />
+          <h3>Редкие животные</h3>
+          <p>Животные из Красной книги России</p>
+          <button>Перейти</button>
+        </div>
+      </a>
+    </section>
+
+    <footer class="site-footer">
+      <p class="footer-title" data-en="Want to get animal news?">
+        Хотите получать новости о животных?
+      </p>
+
+      <form id="feedbackForm" class="subscribe-form">
+        <input type="email" id="userEmail" placeholder="Ваш Email" required />
+        <button type="submit" data-en="Subscribe">Подписаться</button>
+      </form>
+
+      <div id="formMessage"></div>
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>
